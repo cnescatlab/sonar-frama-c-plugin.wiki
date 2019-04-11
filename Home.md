@@ -1,6 +1,7 @@
 Welcome to the sonar-frama-c-plugin wiki!
+
 [![Travis](https://travis-ci.org/lequal/sonar-frama-c-plugin.svg?branch=master)](https://travis-ci.org/lequal/sonar-frama-c-plugin)
-[![SonarQube](https://sonarcloud.io/api/badges/gate?key=sonar-frama-c-plugin)](https://sonarcloud.io/dashboard?id=sonar-frama-c-plugin)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=fr.cnes.sonarqube.plugins%3Asonarframac&metric=alert_status)](https://sonarcloud.io/dashboard?id=fr.cnes.sonarqube.plugins%3Asonarframac)
 
 ----------
 # Table of contents
